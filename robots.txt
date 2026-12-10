@@ -1,0 +1,8 @@
+# jezblade.github.io: el sitio del creador de FrameCore.
+# Todo se puede rastrear. Las páginas de /loom/ son redirecciones a
+# loomframing.com con noindex y su canonical: no se bloquean, pa' que el
+# rastreador las lea y siga a la casa buena.
+User-agent: *
+Allow: /
+
+Sitemap: https://jezblade.github.io/sitemap.xml
